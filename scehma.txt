@@ -1,0 +1,56 @@
+Users
+
+id
+
+email
+
+password_hash
+
+role
+
+wallet_balance
+
+WalletTransactions
+
+id
+
+user_id
+
+type (credit, debit)
+
+amount
+
+reason
+
+reference_id
+
+created_at
+
+Products
+
+id
+
+creator_id
+
+price_in_credits
+
+type (one-time / subscription)
+
+Subscriptions
+
+id
+
+subscriber_id
+
+product_id
+
+start_date
+
+end_date
+
+status
+
+
+access and refresh token 
+could wroker
+cloudflare D1
